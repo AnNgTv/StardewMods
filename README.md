@@ -136,3 +136,7 @@ To package a mod for release:
 1. Switch to `Release` build configuration.
 2. Recompile the mod per the previous section.
 3. Upload the generated `bin/Release/<mod name>-<version>.zip` file from the project folder.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
